@@ -1,15 +1,17 @@
 ## [AfterVoice](https://github.com/shayansiri/AfterVoice)
 
-A client replies five seconds before a scheduled message goes out
+Send a voice note on Telegram and AfterVoice schedules the next two messages
 
-The first check already ran so AfterVoice checks the chat again right before sending
+A crash right after a send can leave the app guessing whether Telegram got it
 
-[Replay the timing offline](https://github.com/shayansiri/AfterVoice/blob/main/demo.py)
+AfterVoice saves each step in SQLite and flags uncertain sends for review instead of risking a duplicate
+
+[Try the offline demo](https://github.com/shayansiri/AfterVoice/blob/main/demo.py) or [read the queue tests](https://github.com/shayansiri/AfterVoice/blob/main/testQueue.py)
 
 ## [PiezoBench](https://github.com/shayansiri/PiezoBench)
 
-Two material models for the same piezoelectric ring give the same rounded value for d33
+PiezoBench turns published crystal data into material tables for COMSOL
 
-Check C11 instead and the gap is about 27 gigapascals
+Averaging the stiffness around a piezoelectric ring shifts C11 by about 27 gigapascals while d33 stays the same
 
-[See what averaging does to the crystal stiffness](https://github.com/shayansiri/PiezoBench/blob/main/stiffness.png) or [check the numbers against the paper](https://github.com/shayansiri/PiezoBench/blob/main/test_piezo.py)
+[See the stiffness curve](https://github.com/shayansiri/PiezoBench/blob/main/stiffness.png) or [check the math against the paper](https://github.com/shayansiri/PiezoBench/blob/main/test_piezo.py)
