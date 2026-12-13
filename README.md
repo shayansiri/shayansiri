@@ -1,19 +1,15 @@
-# Hey there
+## [AfterVoice](https://github.com/shayansiri/AfterVoice)
 
-You can try both of these Python examples without a Telegram account or a COMSOL license
+A client replies five seconds before a scheduled message goes out
 
-## [AfterVoice](https://github.com/shayan-ssg/AfterVoice)
+The first check already ran so AfterVoice checks the chat again right before sending
 
-I built AfterVoice to send two more messages after a Telegram voice note
+[Replay the timing offline](https://github.com/shayansiri/AfterVoice/blob/main/demo.py)
 
-The fun part was catching a reply that came in five seconds before the first message went out
+## [PiezoBench](https://github.com/shayansiri/PiezoBench)
 
-[The demo](https://github.com/shayan-ssg/AfterVoice/blob/main/demo.py) uses a fake clock so you can replay that timing in a few seconds
+Two material models for the same piezoelectric ring give the same rounded value for d33
 
-## [PiezoBench](https://github.com/shayan-ssg/PiezoBench)
+Check C11 instead and the gap is about 27 gigapascals
 
-I used Python to compare two sets of material inputs for a piezoelectric ring in COMSOL
-
-Both gave me the same rounded value for d33 but the values for C11 differed by about 27 gigapascals
-
-[The plot](https://github.com/shayan-ssg/PiezoBench/blob/main/stiffness.png) shows what gets lost in the average and [the tests](https://github.com/shayan-ssg/PiezoBench/blob/main/test_piezo.py) check the math against the paper
+[See what averaging does to the crystal stiffness](https://github.com/shayansiri/PiezoBench/blob/main/stiffness.png) or [check the numbers against the paper](https://github.com/shayansiri/PiezoBench/blob/main/test_piezo.py)
